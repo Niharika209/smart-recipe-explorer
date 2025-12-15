@@ -1,0 +1,68 @@
+[
+  {
+    "id": "rec_101",
+    "name": "Paneer Butter Masala",
+    "cuisine": "Indian",
+    "isVegetarian": true,
+    "prepTimeMinutes": 40,
+    "ingredients": ["paneer", "tomato", "cream", "butter", "spices"],
+    "difficulty": "medium",
+    "instructions": "Heat butter in a pan. Add tomatoes and cook until soft. Add spices and cream. Add paneer and simmer for a few minutes.",
+    "tags": ["dinner", "rich", "party"]
+  },
+  {
+    "id": "rec_102",
+    "name": "Veg Fried Rice",
+    "cuisine": "Chinese",
+    "isVegetarian": true,
+    "prepTimeMinutes": 30,
+    "ingredients": ["rice", "vegetables", "soy sauce", "garlic"],
+    "difficulty": "easy",
+    "instructions": "Cook rice separately. Stir fry vegetables with garlic. Add rice and soy sauce. Mix well.",
+    "tags": ["quick", "lunch"]
+  },
+  {
+    "id": "rec_103",
+    "name": "Chicken Curry",
+    "cuisine": "Indian",
+    "isVegetarian": false,
+    "prepTimeMinutes": 50,
+    "ingredients": ["chicken", "onion", "tomato", "spices"],
+    "difficulty": "medium",
+    "instructions": "Saute onions. Add tomatoes and spices. Add chicken and cook until tender.",
+    "tags": ["dinner", "spicy"]
+  },
+  {
+    "id": "rec_104",
+    "name": "Pasta Alfredo",
+    "cuisine": "Italian",
+    "isVegetarian": true,
+    "prepTimeMinutes": 25,
+    "ingredients": ["pasta", "cream", "butter", "cheese", "garlic"],
+    "difficulty": "easy",
+    "instructions": "Boil pasta. Prepare cream sauce with butter, garlic, and cheese. Mix pasta with sauce.",
+    "tags": ["comfort", "quick"]
+  },
+  {
+    "id": "rec_105",
+    "name": "Vegetable Salad",
+    "cuisine": "International",
+    "isVegetarian": true,
+    "prepTimeMinutes": 15,
+    "ingredients": ["lettuce", "tomato", "cucumber", "olive oil"],
+    "difficulty": "easy",
+    "instructions": "Chop vegetables. Toss with olive oil and seasoning.",
+    "tags": ["healthy", "quick"]
+  },
+  {
+    "id": "rec_106",
+    "name": "Egg Omelette",
+    "cuisine": "Indian",
+    "isVegetarian": false,
+    "prepTimeMinutes": 10,
+    "ingredients": ["eggs", "onion", "butter", "salt"],
+    "difficulty": "easy",
+    "instructions": "Beat eggs. Heat butter. Add onions and eggs. Cook until set.",
+    "tags": ["breakfast", "quick"]
+  }
+]
